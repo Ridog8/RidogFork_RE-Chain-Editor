@@ -687,6 +687,7 @@ class chainHeaderPropertyGroup(bpy.types.PropertyGroup):
 				("32", "HitFlags_Group", ""),
 				("64", "HitFlags_VGround", ""),
 				("110", "HitFlags_Collision", ""),
+				("3", "HitFlags_UNKNFLAG3", ""),
 			   ]
 		)
 	collisionFilterHit1: EnumProperty(
